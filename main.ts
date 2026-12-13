@@ -11,7 +11,11 @@
 // +0.3%: a soft print after the Fed hike forces crowded shorts to cover
 // through the $49,123 resistance shelf. $49,680 is the exact Friday
 // close that squeeze reaches; a close back below $46,492, the weekly
-// streak line, proves the call wrong.
+// streak line, proves the call wrong. The first draft used $49,850;
+// the live field's titles on 13 Dec already carried that exact number
+// eight times, mostly on expiry-pin reasoning, while only one title
+// named PPI, so the number moved to the unclaimed $49,680 and kept
+// the dated catalyst as the one reason.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
